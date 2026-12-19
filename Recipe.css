@@ -1,0 +1,45 @@
+.momos{
+    background-color:rgba(255,213,219);
+    padding-bottom:20px;
+    padding-top:20px;
+    margin-top:0px;
+    text-align:center;
+    font-weight:bold;
+    font-size:20px;
+}
+.momoa{
+    background-color:rgba(255,213,219);
+    padding-bottom:20px;
+    padding-top:20px;
+    margin-top:0px;
+    text-align:center;
+    font-weight:bold;
+    font-size:20px;
+}
+.momo{
+    background-color:rgba(255,213,219);
+    width:300px;
+    margin:0 auto;
+}
+.mr{
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:0px;
+}
+.ms{
+    height:100px;
+    width:100px;
+    margin-top:5px;
+    margin-bottom:5px;
+}
+.mp{
+    margin-top:0px;
+    margin-bottom:0px;
+}
+.om{
+    height:36px;
+    width:200px;
+    border-radius:10px;
+    background-color:black;
+    color:red;
+}
