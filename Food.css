@@ -1,0 +1,139 @@
+.fr{
+    font-size:24px;
+    font-weight:bold;
+    margin-top:0px;
+    background-color:red;
+    padding-top:5px;
+    padding-bottom:5px;
+    text-align:center;
+}
+.fm{
+    display:flex;
+    text-align:center;
+}
+.mu,.hm,.au{
+    margin-left:5px;
+    margin-right:5px;
+    text-decoration:none;
+    color:black;
+}
+.momo{
+    height:100px;
+    width:100px;
+    margin-left:10px;
+    margin-right:10px;
+    margin-top:10px;
+    object-fit:cover;
+}
+.pizza{
+    height:100px;
+    width:100px;
+    margin-left:10px;
+    margin-right:10px;
+    margin-top:10px;
+} 
+.burger{
+    height:100px;
+    width:100px;
+    margin-left:10px;
+    margin-right:10px;
+    margin-top:10px;
+}
+.mm{
+    font-size:20px;
+    margin-top:0px;
+    margin-bottom:0px;
+    font-weight:bold;
+    color:orange;
+}
+.pz{
+    font-size:20px;
+    margin-top:0px;
+    margin-bottom:0px;
+    font-weight:bold;
+    color:orange;
+}
+.bg{
+    font-size:20px;
+    margin-top:0px;
+    margin-bottom:0px;
+    font-weight:bold;
+    color:orange;
+}
+.om{
+    height:36px;
+    width:250px;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:bold;
+    color:red;
+    background-color:black;
+    cursor:pointer;
+}
+.op{
+    height:36px;
+    width:250px;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:bold;
+    color:red;
+    cursor:pointer;
+    background-color:black;
+}
+.ob{
+    height:36px;
+    width:250px;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:bold;
+    color:red;
+    cursor: pointer;
+    background-color:black;
+}
+.momocard{
+    background-color:rgba(255,213,219);
+    padding-bottom:10px;
+    width:250px;
+    margin:0 auto;
+    cursor:pointer;
+}
+.pizzacard{
+    background-color:rgba(255,213,219);
+    padding-top:10px;
+    padding-bottom:10px;
+    width:250px;
+    cursor:pointer;
+    margin:0 auto;
+}
+.burgercard{
+    padding-top:10px;
+    padding-bottom:;
+    cursor:pointer;
+    background-color:rgba(255,213,219);
+    width:250px;
+    margin:0 auto;
+}
+.ap{
+    background-color:red;
+    text-align:center;
+    font-size:18px;
+    font-weight:bold;
+    padding-top:50px;
+    padding-bottom:50px;
+}
+.foodcard{
+    background-color:black;
+    width:300px;
+}
+.aa, .ab, .ac, .ad{
+    height:36px;
+    width:60px;
+    margin-left:5px;
+    margin-right:5px;
+    font-size:18px;
+    font-weight:bold;
+    color:red;
+    background-color:black;
+    border-radius:8px;
+    cursor:pointer;
+}
